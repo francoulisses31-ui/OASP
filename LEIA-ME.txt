@@ -1,0 +1,2 @@
+OASP Community 0.4 — Created by Franco Sobreira
+Sem cadastro ou cobrança no código. Para compartilhar por link, hospede todos os arquivos em um endereço HTTPS. No Safari, use Compartilhar > Adicionar à Tela de Início. Cada navegador/origem tem biblioteca independente; exporte seus arquivos antes de migrar. O reconhecimento opcional pode usar servidores externos. Sem Face ID, criptografia própria ou IA offline nesta versão. A interface pode abrir offline após cache bem-sucedido. Não testado em iOS. Não há hospedagem publicada neste pacote.
